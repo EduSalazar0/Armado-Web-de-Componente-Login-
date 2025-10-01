@@ -1,0 +1,98 @@
+ body{
+  margin: 0;
+ }
+ .layout{
+    display:flex;
+    min-height: 100dvh;
+  }
+.left{
+    background:blue;
+    display:flex;
+    width: 50%;
+    align-items:center;
+    justify-content:center;
+    
+  }
+.left h1{
+  color: white;
+}
+
+.right{
+  display: flex;
+  margin: 0 auto;
+  width: 50%;
+  align-items: center;
+  justify-content: center;
+}
+.content{
+  width: 100%;
+  max-width: 460px;
+}
+.title{
+  margin: 0 0 6px;
+  font-size: 25px;
+}
+.form-content{
+  width: 100%;
+  max-width: 460px;
+}
+#email{
+  width: 100%;
+  outline: none;
+}
+#pass{
+  width: 100%;
+  outline: none;
+}
+.forget-pass{
+  float: right;
+  margin-top: 8px;
+  
+}
+.btt{
+  height: 46px;
+  min-width: 210px;
+  padding: 0 15px;
+  border: none;
+  border-radius: 12px;
+  background: #1e63ff;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 50px;
+}
+.acct {
+  display: grid;
+  place-items: center;
+  margin-top: 50px;
+}
+
+@media (max-width: 960px){
+  .left{
+    display: none;
+  }
+  .right{
+    width: 100%;
+    padding: 40px 24px;
+  }
+  .content,
+  .form-content{
+    max-width: 520px;   
+  }
+  .btt{
+    justify-content: stretch;
+  }
+  .btt button,
+  .btt .btn{
+    width: 100%;         
+  }
+}
+
+@media (max-width: 520px){
+  .right{
+    padding: 28px 16px;
+  }
+  .title{
+    font-size: 24px;
+  }
+}
